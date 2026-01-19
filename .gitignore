@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 模型文件
+models/*.pth
+models/*.zip
+models/*.model
+models/*.npy
+models/*.word2vec
+
+# 结果文件
+results/
+*.xlsx
+*.txt
+
+# 文档
+*.docx
